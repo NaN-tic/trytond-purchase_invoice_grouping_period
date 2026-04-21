@@ -169,7 +169,7 @@ class Test(unittest.TestCase):
         purchase = Purchase()
         purchase.party = supplier_daily
         purchase.purchase_date = today
-        purchase.invoice_method = 'shipment'
+        purchase.invoice_method = 'fulfillment'
         purchase_line = purchase.lines.new()
         purchase_line.product = product
         purchase_line.quantity = 1.0
@@ -290,7 +290,7 @@ class Test(unittest.TestCase):
         # Make another Purchase (monthly)
         purchase = Purchase()
         purchase.party = supplier_monthly
-        purchase.invoice_method = 'shipment'
+        purchase.invoice_method = 'fulfillment'
         purchase_line = purchase.lines.new()
         purchase_line.product = product
         purchase_line.quantity = 2.0
@@ -359,7 +359,7 @@ class Test(unittest.TestCase):
         purchase = Purchase()
         purchase.party = supplier_biweekly
         purchase.purchase_date = past_month
-        purchase.invoice_method = 'shipment'
+        purchase.invoice_method = 'fulfillment'
         purchase_line = purchase.lines.new()
         purchase_line.product = product
         purchase_line.quantity = 1.0
@@ -384,7 +384,7 @@ class Test(unittest.TestCase):
         purchase = Purchase()
         purchase.party = supplier_biweekly
         purchase.purchase_date = past_month
-        purchase.invoice_method = 'shipment'
+        purchase.invoice_method = 'fulfillment'
         purchase_line = purchase.lines.new()
         purchase_line.product = product
         purchase_line.quantity = 2.0
@@ -422,7 +422,7 @@ class Test(unittest.TestCase):
         purchase = Purchase()
         purchase.party = supplier_biweekly
         purchase.purchase_date = same_biweekly
-        purchase.invoice_method = 'shipment'
+        purchase.invoice_method = 'fulfillment'
         purchase_line = purchase.lines.new()
         purchase_line.product = product
         purchase_line.quantity = 4.0
